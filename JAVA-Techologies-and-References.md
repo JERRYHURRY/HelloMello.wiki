@@ -22,6 +22,8 @@
 **UI(User Interface) based frameworks**
 * JSF(Java Server Faces)(1.x)
 * JSF(Java Server Faces)(2.x)
+* PrimeFaces
+* RichFaces
 
 **Persistence frameworks**
 * JPA (Java Persistence API-Application Programming Interface)
