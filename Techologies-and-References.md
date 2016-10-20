@@ -1,4 +1,5 @@
-### Different Technologies / Topics used for Web Application Developement 
+### Different Technologies / Topics used for Web Application Development 
+## JAVA 
 * Core Java
 * Java Servlets
 * JavaServer Pages (JSP)
@@ -22,17 +23,23 @@
 ** Persistence frameworks
 * JPA (Java Persistence API-Application Programming Interface)
 * MyBatis (ORM-Object Relation Mapping framework)
-** Database
+
+## Database
 * IBM DB2 (Database)
-** Application Servers
+
+Application Servers
 * IBM WebSphere  Application Server
 * Apache Tomcat
 
-Other Web Technologies
+## Web 
 * HTML(Hyper Text Markup Language)
 * CSS(Cascaded Style Sheet)
 * JavaScript
 * AJAX(Asynchronous Java and XML)
 * XML
+
+## Build Tools
+* Ant
+* Maven
 
 
