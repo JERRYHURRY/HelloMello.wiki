@@ -24,9 +24,6 @@
 * JPA (Java Persistence API-Application Programming Interface)
 * MyBatis (ORM-Object Relation Mapping framework)
 
-## Database
-* IBM DB2 (Database)
-
 Application Servers
 * IBM WebSphere  Application Server
 * Apache Tomcat
