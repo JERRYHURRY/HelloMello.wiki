@@ -12,15 +12,16 @@
 * Java Transaction API (JTA)
 * J2EE Connector Architecture (J2EE-CA, or JCA)
 * EJB(Enterprise Java Beans)
-** Java Frame works
-** Model View Controller based frameworks
+**Java Frame works**
+
+**Model View Controller based frameworks**
  * Struts(1.x) 
  * Struts(2.x)
  * Spring 3.x
-** UI(User Interface) based frameworks
+**UI(User Interface) based frameworks**
 * JSF(Java Server Faces)(1.x)
 * JSF(Java Server Faces)(2.x)
-** Persistence frameworks
+**Persistence frameworks**
 * JPA (Java Persistence API-Application Programming Interface)
 * MyBatis (ORM-Object Relation Mapping framework)
 
