@@ -1,1 +1,4 @@
-DATA REPORTS GENERATING TOOLS
+## DATA REPORTS GENERATING TOOLS
+* [IBM COGNOS](http://www-03.ibm.com/software/products/en/cognos-analytics)
+* [Informatica](https://www.informatica.com/)
+* [Teradata](http://www.teradata.com/)
