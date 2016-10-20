@@ -12,6 +12,7 @@
 * Java Transaction API (JTA)
 * J2EE Connector Architecture (J2EE-CA, or JCA)
 * EJB(Enterprise Java Beans)
+
 **Java Frame works**
 **Model View Controller based frameworks**
  * Struts(1.x) 
