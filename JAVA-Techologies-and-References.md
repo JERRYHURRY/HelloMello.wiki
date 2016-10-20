@@ -24,19 +24,6 @@
 * JPA (Java Persistence API-Application Programming Interface)
 * MyBatis (ORM-Object Relation Mapping framework)
 
-Application Servers
-* IBM WebSphere  Application Server
-* Apache Tomcat
 
-## Web 
-* HTML(Hyper Text Markup Language)
-* CSS(Cascaded Style Sheet)
-* JavaScript
-* AJAX(Asynchronous Java and XML)
-* XML
-
-## Build Tools
-* Ant
-* Maven
 
 
