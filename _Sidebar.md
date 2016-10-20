@@ -1,12 +1,16 @@
 * [Tutorials](https://www.tutorialspoint.com/)
-* [Web Technologies](https://docs.oracle.com/javase/tutorial/)
+* [Web Technologies](http://www.w3schools.com/)
+* [Java6 Tutorials](http://docs.oracle.com/javaee/6/tutorial/doc/docinfo.html)
 * [Java2SE](https://docs.oracle.com/javase/tutorial/)
-* Apache Tomcat 
-* Eclipse Download
-* ANT
-* ANT
-* ANT
-* ANT
-* ANT
-* ANT
- 
+* [Apache Tomcat](https://tomcat.apache.org/index.html) 
+* [Eclipse Download](https://eclipse.org/downloads/)
+* [Apache ANT](http://ant.apache.org/) 
+* [IBM DB2](http://www.ibm.com/developerworks/data/newto/db2basics.html)
+* [IBM WebSphere]http://www.ibm.com/support/knowledgecenter/SSEQTP_8.5.5/as_ditamaps/was855_welcome_base_dist_iseries.html)
+* [Spring](https://spring.io/docs)
+* [Struts](https://struts.apache.org/)
+* [Java Server Faces(JSF)](https://javaserverfaces.java.net/)
+* [MyBatis](http://www.mybatis.org/mybatis-3/getting-started.html)
+* [JPA](http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html)
+* [JQuery](https://jquery.com/)
+* [HIbernate](http://hibernate.org/orm/)
