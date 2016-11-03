@@ -1,1 +1,1 @@
-[Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/) http://www.chiark.greenend.org.uk/~sgtatham/putty/
+[Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/)
