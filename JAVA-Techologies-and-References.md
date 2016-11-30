@@ -1,7 +1,7 @@
 ### Different Technologies / Topics used for Web Application Development 
 ## JAVA 
 * Core Java
-* Java Servlets
+* Java [Servlets](https://www.tutorialspoint.com/servlets/)
 * JavaServer Pages ([JSP](https://www.tutorialspoint.com/jsp/))
 * Enterprise JavaBeans (EJB)
 * Java Message Service (JMS)
