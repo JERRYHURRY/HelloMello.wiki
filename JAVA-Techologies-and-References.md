@@ -2,7 +2,7 @@
 ## JAVA 
 * Core Java
 * Java Servlets
-* JavaServer Pages (JSP)
+* JavaServer Pages ([JSP](https://www.tutorialspoint.com/jsp/))
 * Enterprise JavaBeans (EJB)
 * Java Message Service (JMS)
 * Java Naming and Directory Interface (JNDI)
